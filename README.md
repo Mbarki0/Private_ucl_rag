@@ -1,5 +1,9 @@
 # UEFA Champions League RAG Assistant
 
+
+https://github.com/user-attachments/assets/cfa31313-638d-49cb-b09f-a58f37da2594
+
+
 Un assistant conversationnel intelligent spécialisé dans les statistiques et l'histoire de la Ligue des Champions de l'UEFA. Ce projet implémente une architecture **RAG (Retrieval-Augmented Generation)** s'exécutant localement, couplée à une interface utilisateur sur mesure reproduisant la charte graphique officielle de l'UEFA.
 
 ## Stack Technique
