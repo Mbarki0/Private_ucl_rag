@@ -1,0 +1,19 @@
+# ─── LLM & Orchestration ───
+langchain>=0.2.0
+langchain-community
+langchain-chroma
+langchain-huggingface
+
+# ─── Traitement de documents & Base Vectorielle ───
+pypdf
+chromadb
+sentence-transformers
+
+# ─── Modèles & Accélération GPU (CUDA) ───
+torch
+transformers
+accelerate
+bitsandbytes
+
+# ─── Interface Graphique ───
+gradio>=4.0.0
